@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGen Phone Pro - 혁신의 시작</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-image-glow {
+            filter: drop-shadow(0 0 30px rgba(59, 130, 246, 0.3));
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="smartphone" class="text-blue-600"></i>
+                    <span class="text-xl font-bold tracking-tight">NextGen <span class="text-blue-600">Mobile</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#features" class="hover:text-blue-600 transition">주요기능</a>
+                    <a href="#specs" class="hover:text-blue-600 transition">상세스펙</a>
+                    <a href="#pricing" class="hover:text-blue-600 transition">구매혜택</a>
+                </div>
+                <div>
+                    <a href="#pricing" class="bg-blue-600 text-white px-5 py-2 rounded-full font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-200">
+                        지금 구매하기
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-20 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center">
+            <div class="lg:w-1/2 text-center lg:text-left mb-12 lg:mb-0">
+                <span class="inline-block px-4 py-1.5 bg-blue-50 text-blue-600 rounded-full text-sm font-bold mb-4">
+                    2024년형 신제품 출시
+                </span>
+                <h1 class="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+                    상상을 넘어서는 <br/>
+                    <span class="gradient-text">압도적 경험</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-lg mx-auto lg:mx-0">
+                    NextGen Phone Pro와 함께라면 당신의 일상이 예술이 됩니다. 초고해상도 카메라와 가장 빠른 프로세서를 직접 경험해 보세요.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <button class="bg-gray-900 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-black transition flex items-center justify-center gap-2">
+                        사전예약 상담신청 <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </button>
+                    <button class="bg-white border-2 border-gray-200 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-50 transition">
+                        제품 영상 보기
+                    </button>
+                </div>
+                <p class="mt-4 text-sm text-gray-500">* 사전예약 시 갤럭시 워치6 50% 할인권 증정</p>
+            </div>
+            <div class="lg:w-1/2 flex justify-center relative">
+                <div class="absolute inset-0 bg-blue-100 rounded-full blur-3xl opacity-20 transform -translate-y-10"></div>
+                <!-- Placeholder for Smartphone Image -->
+                <div class="relative hero-image-glow">
+                    <svg width="320" height="640" viewBox="0 0 320 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="10" y="10" width="300" height="620" rx="40" fill="#1A1A1A" />
+                        <rect x="20" y="20" width="280" height="600" rx="32" fill="#E5E7EB" />
+                        <!-- Screen Content Simulation -->
+                        <rect x="25" y="25" width="270" height="590" rx="30" fill="url(#screen_grad)" />
+                        <defs>
+                            <linearGradient id="screen_grad" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#3b82f6" />
+                                <stop offset="100%" stop-color="#8b5cf6" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="160" cy="50" r="10" fill="#000" />
+                    </svg>
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-white font-bold text-2xl text-center w-full px-10">
+                        [Image of Latest Smartphone]
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">왜 NextGen Mobile인가요?</h2>
+                <p class="text-gray-600">전작 대비 40% 향상된 성능과 혁신적인 기능을 확인하세요.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-8 bg-gray-50 rounded-3xl hover:shadow-xl transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <i data-lucide="camera" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">2억 화소 카메라</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        어두운 밤에도 대낮처럼 선명하게. AI 딥러닝 기술이 적용된 200MP 렌즈로 일상의 모든 순간을 기록하세요.
+                    </p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-8 bg-gray-50 rounded-3xl hover:shadow-xl transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center text-purple-600 mb-6 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                        <i data-lucide="cpu" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">차세대 프로세서</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        가장 빠르고 효율적인 4nm 칩셋 탑재. 고사양 게임부터 영상 편집까지 끊김 없이 매끄럽게 처리합니다.
+                    </p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-8 bg-gray-50 rounded-3xl hover:shadow-xl transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center text-green-600 mb-6 group-hover:bg-green-600 group-hover:text-white transition-colors">
+                        <i data-lucide="battery-charging" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">초강력 배터리</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        단 30분 충전으로 온종일 사용. 지능형 배터리 관리 시스템이 사용 패턴에 맞춰 전력을 최적화합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Benefit Section -->
+    <section id="pricing" class="py-20 bg-gray-900 text-white overflow-hidden relative">
+        <div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-96 h-96 bg-blue-500 rounded-full blur-[120px] opacity-20"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">지금 구매하면 역대급 혜택</h2>
+                <p class="text-gray-400">오직 한정 기간 동안만 제공되는 특별 프로모션입니다.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="mt-1 bg-blue-600/20 p-2 rounded-lg text-blue-400">
+                            <i data-lucide="check-circle" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-1">최대 24개월 무이자 할부</h4>
+                            <p class="text-gray-400">국내 5대 카드사 결제 시 부담 없는 할부 혜택을 제공합니다.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="mt-1 bg-blue-600/20 p-2 rounded-lg text-blue-400">
+                            <i data-lucide="check-circle" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-1">중고폰 특별 보상제</h4>
+                            <p class="text-gray-400">기존 기기 반납 시 중고가에 최대 15만원을 추가로 보상해 드립니다.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="mt-1 bg-blue-600/20 p-2 rounded-lg text-blue-400">
+                            <i data-lucide="check-circle" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold mb-1">액세서리 웰컴 패키지</h4>
+                            <p class="text-gray-400">고속 충전기, 정품 케이스, 보호 필름 3종 세트가 모두 포함됩니다.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white text-gray-900 p-10 rounded-[2.5rem] shadow-2xl relative">
+                    <div class="absolute -top-4 -right-4 bg-red-500 text-white px-4 py-2 rounded-xl font-bold transform rotate-12 shadow-lg">
+                        Best Seller
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Pro Max 256GB</h3>
+                    <div class="flex items-baseline gap-2 mb-6">
+                        <span class="text-4xl font-black">1,450,000원</span>
+                        <span class="text-gray-500 line-through">1,600,000원</span>
+                    </div>
+                    
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">이름</label>
+                            <input type="text" class="w-full px-4 py-3 bg-gray-100 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" placeholder="성함을 입력하세요">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">연락처</label>
+                            <input type="tel" class="w-full px-4 py-3 bg-gray-100 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none" placeholder="010-0000-0000">
+                        </div>
+                        <div class="flex items-center gap-2 text-sm text-gray-600 mb-6">
+                            <input type="checkbox" id="privacy" class="w-4 h-4 rounded border-gray-300">
+                            <label for="privacy">개인정보 수집 및 활용에 동의합니다.</label>
+                        </div>
+                        <button type="button" onclick="handleSubmit()" class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition shadow-xl shadow-blue-500/20">
+                            상담 예약 완료하기
+                        </button>
+                    </form>
+                    <p id="successMsg" class="hidden mt-4 text-center text-green-600 font-bold">상담 예약이 접수되었습니다! 곧 연락드리겠습니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-2 text-gray-400">
+                    <i data-lucide="smartphone" class="w-5 h-5"></i>
+                    <span class="font-bold">NextGen Mobile</span>
+                </div>
+                <div class="flex gap-8 text-gray-500 text-sm">
+                    <a href="#" class="hover:text-blue-600">이용약관</a>
+                    <a href="#" class="hover:text-blue-600 font-bold text-gray-700">개인정보처리방침</a>
+                    <a href="#" class="hover:text-blue-600">고객센터</a>
+                </div>
+                <div class="text-gray-400 text-xs">
+                    © 2024 NextGen Mobile Inc. All rights reserved.
+                </div>
+            </div>
+            <div class="mt-8 text-center text-xs text-gray-400 leading-relaxed">
+                본 페이지에 기재된 모든 이미지 및 사양은 연출된 것이며, 실제 제품과 차이가 있을 수 있습니다. <br/>
+                할부 혜택 및 중고폰 보상은 카드사 및 당사 사정에 따라 변경될 수 있습니다.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Simple Form Submission Feedback
+        function handleSubmit() {
+            const successMsg = document.getElementById('successMsg');
+            successMsg.classList.remove('hidden');
+            
+            // In a real application, you would send this to your server
+            console.log("Form submitted");
+            
+            // Clear message after 5 seconds
+            setTimeout(() => {
+                successMsg.classList.add('hidden');
+            }, 5000);
+        }
+
+        // Smooth Scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
