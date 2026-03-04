@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGen Phone - 미래를 먼저 만나보세요</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-animation {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="smartphone" class="text-blue-600"></i>
+                    <span class="text-xl font-bold tracking-tight">NEXTGEN</span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#features" class="hover:text-blue-600 transition">주요 기능</a>
+                    <a href="#specs" class="hover:text-blue-600 transition">스펙</a>
+                    <a href="#reviews" class="hover:text-blue-600 transition">구매 후기</a>
+                </div>
+                <div>
+                    <a href="#buy" class="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition">
+                        지금 구매하기
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 text-white text-center md:text-left">
+                <span class="inline-block bg-blue-500/20 text-blue-400 px-4 py-1 rounded-full text-sm font-semibold mb-6">
+                    신제품 출시: NextGen Pro Max
+                </span>
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                    스마트폰의 새로운 기준,<br/>한계를 뛰어넘다
+                </h1>
+                <p class="text-lg text-slate-300 mb-10 max-w-xl">
+                    가장 진보된 카메라 시스템과 혁신적인 성능. <br/>
+                    오늘 당신의 손안에서 펼쳐지는 미래를 경험하세요.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <button class="bg-white text-slate-900 px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-100 transition flex items-center justify-center gap-2">
+                        구매하기 <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </button>
+                    <button class="glass-effect text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/10 transition">
+                        더 알아보기
+                    </button>
+                </div>
+            </div>
+            <div class="md:w-1/2 mt-16 md:mt-0 relative flex justify-center">
+                <div class="relative w-64 md:w-80 float-animation">
+                    <!-- Placeholder for Phone Image -->
+                    <div class="bg-gradient-to-tr from-slate-700 to-slate-400 w-full aspect-[9/19] rounded-[3rem] border-[8px] border-slate-800 shadow-2xl relative overflow-hidden">
+                        <div class="absolute inset-0 bg-cover bg-center opacity-80" style="background-image: url('https://images.unsplash.com/photo-1616348436168-de43ad0db179?auto=format&fit=crop&q=80&w=800')"></div>
+                        <div class="absolute top-4 left-1/2 -translate-x-1/2 w-20 h-6 bg-slate-900 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">비교할 수 없는 압도적인 성능</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">일상의 모든 순간을 특별하게 만들어주는 기술들이 담겨있습니다.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center group p-8 rounded-2xl hover:bg-slate-50 transition">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="camera" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">1억 800만 화소 카메라</h3>
+                    <p class="text-slate-600">어두운 밤에도 선명하게, 먼 거리도 눈앞에 있는 것처럼 생생하게 담아냅니다.</p>
+                </div>
+                
+                <div class="text-center group p-8 rounded-2xl hover:bg-slate-50 transition">
+                    <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="cpu" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">초고성능 A17 칩셋</h3>
+                    <p class="text-slate-600">고사양 게임부터 멀티태스킹까지 멈춤 없는 압도적인 속도를 경험하세요.</p>
+                </div>
+                
+                <div class="text-center group p-8 rounded-2xl hover:bg-slate-50 transition">
+                    <div class="w-16 h-16 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="battery-charging" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">올데이 배터리</h3>
+                    <p class="text-slate-600">단 한 번의 충전으로 아침부터 밤늦게까지 걱정 없이 사용할 수 있습니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotion Section -->
+    <section class="py-20 bg-slate-900 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">오직 이번 달에만 드리는<br/>특별한 구매 혜택</h2>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="check-circle-2" class="text-green-400"></i>
+                            <span>중고폰 보상 판매 최대 50만원 할인</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="check-circle-2" class="text-green-400"></i>
+                            <span>24개월 무이자 할부 혜택</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="check-circle-2" class="text-green-400"></i>
+                            <span>정품 케이스 및 초고속 충전기 증정</span>
+                        </li>
+                    </ul>
+                    <div class="text-2xl font-bold text-blue-400 mb-8">월 34,900원부터 시작</div>
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-xl font-bold transition">
+                        혜택 확인하고 신청하기
+                    </button>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                    <div class="aspect-square bg-slate-800 rounded-3xl flex items-center justify-center">
+                        <div class="text-center">
+                            <i data-lucide="truck" class="w-10 h-10 mx-auto mb-2 text-blue-400"></i>
+                            <p>전국 무료 배송</p>
+                        </div>
+                    </div>
+                    <div class="aspect-square bg-slate-800 rounded-3xl flex items-center justify-center mt-8">
+                        <div class="text-center">
+                            <i data-lucide="shield-check" class="w-10 h-10 mx-auto mb-2 text-blue-400"></i>
+                            <p>2년 무상 보증</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Review Section -->
+    <section id="reviews" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-16">실제 구매 고객들의 솔직한 후기</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-slate-600 mb-6 italic">"카메라 성능이 정말 미쳤어요. 밤에 찍어도 낮처럼 선명하게 나오네요. 디자인도 너무 고급스럽습니다."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-slate-200 rounded-full"></div>
+                        <div>
+                            <div class="font-bold">김*준 님</div>
+                            <div class="text-sm text-slate-400">실구매자</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- More reviews can be added here -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-slate-600 mb-6 italic">"배터리가 정말 오래가서 보조배터리를 이제 안 들고 다녀요. 성능도 빠릿해서 게임할 때 스트레스가 없네요."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-slate-200 rounded-full"></div>
+                        <div>
+                            <div class="font-bold">이*영 님</div>
+                            <div class="text-sm text-slate-400">실구매자</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-slate-600 mb-6 italic">"할인 혜택이 좋아서 바로 바꿨는데 대만족입니다. 배송도 주문한 다음 날 바로 왔어요!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 bg-slate-200 rounded-full"></div>
+                        <div>
+                            <div class="font-bold">박*현 님</div>
+                            <div class="text-sm text-slate-400">실구매자</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="buy" class="py-24 bg-blue-600 text-white text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-5xl font-bold mb-8">망설임은 배송만 늦출 뿐</h2>
+            <p class="text-xl text-blue-100 mb-12">지금 바로 신청하고 최신 스마트폰의 주인공이 되세요.</p>
+            <div class="max-w-md mx-auto bg-white p-8 rounded-3xl text-slate-900 shadow-xl">
+                <form id="contact-form" class="space-y-4 text-left">
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">성함</label>
+                        <input type="text" placeholder="홍길동" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">연락처</label>
+                        <input type="tel" placeholder="010-0000-0000" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <button type="button" onclick="handleSubmit()" class="w-full bg-blue-600 text-white py-4 rounded-lg font-bold hover:bg-blue-700 transition">
+                        간편 상담 신청하기
+                    </button>
+                    <p class="text-[10px] text-slate-400 text-center mt-4">
+                        * 개인정보는 상담 목적으로만 활용되며 상담 종료 후 즉시 파기됩니다.
+                    </p>
+                </form>
+                <div id="success-msg" class="hidden py-8 text-center">
+                    <i data-lucide="circle-check" class="w-12 h-12 text-green-500 mx-auto mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">신청이 완료되었습니다!</h3>
+                    <p class="text-slate-500">빠른 시간 내에 전문 상담원이 연락드리겠습니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-100 py-12 text-slate-500 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center gap-2 mb-6 text-slate-800">
+                <i data-lucide="smartphone" class="w-6 h-6"></i>
+                <span class="text-lg font-bold">NEXTGEN</span>
+            </div>
+            <p class="mb-4">서울특별시 강남구 테헤란로 123 (주)넥스트젠모바일</p>
+            <p class="mb-4">사업자 등록번호: 123-45-67890 | 통신판매업 신고번호: 제2024-서울강남-0000호</p>
+            <p>© 2024 NEXTGEN Mobile. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Handle Form Submission
+        function handleSubmit() {
+            const form = document.getElementById('contact-form');
+            const success = document.getElementById('success-msg');
+            
+            // Simple visual transition
+            form.classList.add('hidden');
+            success.classList.remove('hidden');
+        }
+
+        // Add some scroll effects
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
